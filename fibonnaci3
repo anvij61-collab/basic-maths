@@ -1,0 +1,28 @@
+3. Write a program to check.whether a given number is a term in Fibonacci series or not
+
+public class Main {
+    public static boolean isFibonacci(int num) {
+        int a = 0;
+        int b = 1;
+        while (a <= num) {
+            if (a == num) {
+                return true;
+            }
+            int c = a + b;
+            a = b;
+            b = c;
+        }
+        return false;
+    }
+
+    public static void main(String[] args) {
+
+        int num = 21;
+
+        if (isFibonacci(num)) {
+            System.out.println("Yes, it is a Fibonacci number");
+        } else {
+            System.out.println("No, it is not a Fibonacci number");
+        }
+    }
+}
